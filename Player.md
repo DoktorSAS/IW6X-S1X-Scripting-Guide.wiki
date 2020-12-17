@@ -2,7 +2,7 @@
 
 | Function Name  | Function Call  | Description  |
 |---|---|---|
-| freezecontrols  | freezecontrols( boolean )  | This function can be used to block a player from moving | 
+| freezecontrols  | player.freezecontrols( boolean )  | This function can be used to block a player from moving | 
 
 
 # Player data
