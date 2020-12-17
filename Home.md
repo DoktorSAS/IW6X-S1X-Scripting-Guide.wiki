@@ -2,7 +2,7 @@
 [IW6X](https://xlabs.dev/) is a Call Of Duty Ghost client that lets you play with other users through servers managed by the community itself. This client allows you to make changes to the game and modes through the [Lua](https://www.lua.org/) programming language. 
 This guide is intended to help you understand the basic mechanisms for scripting in Lua on [IW6X](https://xlabs.dev/).
 
-# Notify
+# Notify / Events
 Notifications are in-game events called on certain occasions. Through lua we can determine what to do once we receive a notify. In fact we can capture these Notify and choose the operations to do.
 IW6X provides two functions for notifications, one is used to call it every time the event is captured ( `level:onnotify("event", function)` ) and another is used once, the first time the event occurs ( `level:onnotifyonce("event",function)` ).
 * level:onnotify("event", function)
@@ -51,4 +51,21 @@ function functionName( par1, par2, ..., parX)
 end
 ```
 
+# Entity
+An entity we can define it as an object that contains the information of a certain scope. We can recognize different entities such as the player entity or the level entity. To get this information we need to call the variable representing the entity and write .nameparameter.
+
+Exemple:
+
+`player.name` or `level.gameended`
+
+### Player
+The player entity represents the player, in fact through an entity of type player we can get different information. 
+
+```Lua
+function onPlayerSpawnedOnce( player )
+    game:clientprint(player, "Welcome to the Server " .. player.name);  
+end
+
+level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
+```
 
