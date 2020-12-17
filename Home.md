@@ -74,7 +74,7 @@ The level entity represents the state of the game, we can in fact recognize stat
 
 ```Lua
 function onPlayerSpawnedOnce( player )
-    while level.gameended do
+    if level.gameended then
         game:clientprint(player, "Welcome to the Server " .. player.name);  
     end
 end
