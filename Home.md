@@ -4,6 +4,9 @@ This guide is intended to help you understand the basic mechanisms for scripting
 
 # Notify
 Notifications are in-game events called on certain occasions. Through lua we can determine what to do once we receive a notify. In fact we can capture these Notify and choose the operations to do.
+IW6X provides two functions for notifications, one is used to call it every time the event is captured ( `level:onnotify("event", function)` ) and another is used once, the first time the event occurs ( `level:onnotifyonce("event",function)` ).
+* level:onnotify("event", function)
+* level:onnotifyonce("event",function)
 ### onPlayerSpawned
 ```Lua
 function onPlayerSpawnedOnce( player ){
