@@ -1,4 +1,4 @@
-  * [Scripting Guide](https://github.com/RaidMax/IW4M-Admin/wiki/Home)
-  * [Functions List](https://github.com/RaidMax/IW4M-Admin/wiki/Functions)
-	* [Player](https://github.com/RaidMax/IW4M-Admin/wiki/Player)
-	* [Level](https://github.com/RaidMax/IW4M-Admin/wiki/Level)
+  * [Scripting Guide](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/Home)
+  * [Functions List](https://github.com/DoktorSAS/IW6X-Scripting-Guide/Functions)
+	* [Player](https://github.com/DoktorSAS/IW6X-Scripting-Guide/Player)
+	* [Level](https://github.com/DoktorSAS/IW6X-Scripting-Guide/Level)
