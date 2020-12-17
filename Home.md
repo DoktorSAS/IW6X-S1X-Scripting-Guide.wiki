@@ -8,14 +8,22 @@ IW6X provides two functions for notifications, one is used to call it every time
 * level:onnotify("event", function)
 * level:onnotifyonce("event",function)
 ### onPlayerSpawned
+##### Once
 ```Lua
 function onPlayerSpawnedOnce( player ){
     ...
 }
 
+level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
+```
+##### Not Once
+```Lua
+function onPlayerSpawned( player ){
+    ...
+}
+
 level:onnotify("spawned_player", onPlayerSpawned)
 ```
-
 
 
 
