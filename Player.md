@@ -9,6 +9,6 @@
 
 
 | Data Name  | Data Call  | Description  |
-|:---|:---:|:---:|
+|:---|:-----------:|:---:|
 | name  | `player.name`  | This data value contains the name of the player | 
 
