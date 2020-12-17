@@ -69,3 +69,18 @@ end
 level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
 ```
 
+### Level
+The level entity represents the state of the game, we can in fact recognize states through these entities
+
+```Lua
+function onPlayerSpawnedOnce( player )
+    while level.gameended do
+        game:clientprint(player, "Welcome to the Server " .. player.name);  
+    end
+end
+
+level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
+```
+
+
+
