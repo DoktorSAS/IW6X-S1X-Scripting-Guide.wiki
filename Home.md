@@ -25,7 +25,7 @@ end
 level:onnotify("spawned_player", onPlayerSpawned)
 ```
 # Functions
-Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call.
+Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call. [Functions in lua](https://www.lua.org/pil/5.html) start at **functions** call and end at **end** call.
 ```Lua
 function functionName()
     ...
