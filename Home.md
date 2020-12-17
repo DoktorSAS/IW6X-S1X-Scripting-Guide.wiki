@@ -10,20 +10,27 @@ IW6X provides two functions for notifications, one is used to call it every time
 ### onPlayerSpawned
 ##### Once
 ```Lua
-function onPlayerSpawnedOnce( player ){
+function onPlayerSpawnedOnce( player )
     ...
-}
+end
 
 level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
 ```
 ##### Not Once
 ```Lua
-function onPlayerSpawned( player ){
+function onPlayerSpawned( player )
     ...
-}
+end
 
 level:onnotify("spawned_player", onPlayerSpawned)
 ```
+# Functions
+Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call.
+```Lua
+function functionName()
+    ...
+end
 
+```
 
 
