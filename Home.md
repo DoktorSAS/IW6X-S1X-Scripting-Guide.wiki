@@ -24,13 +24,31 @@ end
 
 level:onnotify("spawned_player", onPlayerSpawned)
 ```
-# Functions
-Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call. [Functions in lua](https://www.lua.org/pil/5.html) start at **functions** call and end at **end** call.
+# Functions & Parameters
+Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call. [Functions in lua](https://www.lua.org/pil/5.html) start at **functions** call and end at **end** call. Functions may or may not have
+parameters. 
+#### Parameters
+When a parameter or variable has no value its default value will be nil, which is the equivalent of null. Variables and parameters do not have type beware of comparing strings with numbers
+##### No parameters
+
 ```Lua
+
+functionName();
+
 function functionName()
     ...
 end
+```
+##### Parameters
+If a function requires parameters remember to pass the parameters when you call the function. 
 
+```Lua
+
+functionName(par1, par2, ..., parX)
+
+function functionName( par1, par2, ..., parX)
+    ...
+end
 ```
 
 
