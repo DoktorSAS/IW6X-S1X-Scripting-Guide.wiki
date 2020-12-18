@@ -86,8 +86,11 @@ function onPlayerSpawnedOnce( player )
         game:clientprint(player, "Welcome to the Server " .. player.name);  
     end
 end
+function onPlayerConnected( player )
+    local spawnListener = player:onnotifyonce("spawned_player", function() onPlayerSpawnedOnce(player) end);
+end
 
-level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
+level:onnotify("connected", onPlayerConnected)
 ```
 
 # Loop
@@ -108,6 +111,7 @@ function onPlayerConnected( player )
     end)
 end
 
+level:onnotify("connected", onPlayerConnected)
 ```
 
 # Socials
