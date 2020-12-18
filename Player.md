@@ -4,8 +4,8 @@ Functions of an entity can be called using the variable representing the entity 
 
 | Function Name  | Function Call  | Description  |
 |:---|:-----------:|---:|
-| freezecontrols  | ```player.freezecontrols( boolean )```  | This function can be used to block a player from moving | 
-| iclientprintlnbold| ```player.iclientprintlnbold( String )```  | This function can be used print on the center of the screen a message | 
+| freezecontrols  | ```player:freezecontrols( boolean )```  | This function can be used to block a player from moving | 
+| iclientprintlnbold| ```player:iclientprintlnbold( String )```  | This function can be used print on the center of the screen a message | 
 
 
 # Player data
