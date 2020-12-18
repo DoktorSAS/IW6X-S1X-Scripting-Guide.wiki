@@ -14,7 +14,11 @@ function onPlayerSpawnedOnce( player )
     ...
 end
 
-level:onnotifyonce("spawned_player", function() onPlayerSpawnedOnce( player ) end)
+function onPlayerConnected( player )
+    local spawnListener = player:onnotifyonce("spawned_player", function() onPlayerSpawnedOnce(player) end);
+end
+
+level:onnotify("connected", onPlayerConnected)
 ```
 ##### Not Once
 ```Lua
@@ -22,7 +26,11 @@ function onPlayerSpawned( player )
     ...
 end
 
-level:onnotify("spawned_player", function() onPlayerSpawned( player ) end)
+function onPlayerConnected( player )
+    local spawnListener = player:onnotify("spawned_player", function() onPlayerSpawned(player) end);
+end
+
+level:onnotify("connected", onPlayerConnected)
 ```
 # Functions & Parameters
 Functions represent the operations that need to be performed. Calling a function allows you to perform as many operations as you deem necessary with a single call. [Functions in lua](https://www.lua.org/pil/5.html) start at **functions** call and end at **end** call. Functions may or may not have
