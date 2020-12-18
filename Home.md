@@ -84,7 +84,7 @@ level:onnotifyonce("spawned_player", onPlayerSpawnedOnce)
 
 # Loop
 
-it is possible to call some loops through a function `game:oninterval`, in fact specifying the function to call and specifying a time for the next chaimata to the function we can create some loops. It is good to assign these loops to a variable. This allows you to terminate the loop at a time you decide. In the example I decided to end the loop when the player leaves the game. In a few words I make an operation that cleans up the script by stopping the things that are no longer necessary.
+it is possible to call some loops through a function `game:oninterval`, in fact specifying the function to call and specifying a time for the next call to the function we can create some loops. It is good to assign these loops to a variable. This allows you to terminate the loop at a time you decide. In the example I decided to end the loop when the player leaves the game. In a few words I make an operation that cleans up the script by stopping the things that are no longer necessary.
 The game:oninterval function has two parameters 
 1. Function to call
 2. Time to call again the Function to call in milliseconds
