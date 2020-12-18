@@ -4,11 +4,11 @@ The functions listed below are the functions made available by the [X Labs](http
 
 |  Function Name |  Function Call | Description | 
 |:---|:-----------:|:---:|
-| clientprint  | ```game:clientprint(player, "Message" )``` | This function is to make an iPrintLn to the player defined in the function call |
+| clientprint  | ```game:clientprint(player, string )``` | This function is to make an iPrintLn to the player defined in the function call |
 | oninterval |  ```game:oninterval( function, time )``` | This function can be used to make loops | 
-|  Function Name |  Function Call | Description | 
-|  Function Name |  Function Call | Description | 
-|  Function Name |  Function Call | Description | 
-|  Function Name |  Function Call | Description | 
-|  Function Name |  Function Call | Description | 
-|  Function Name |  Function Call | Description | 
+| executecommand | ```game:executecommand( string )``` | This function is to execute console command dircetly from Lua script | 
+| ambientplay |  ```game:ambientplay( string )``` | This function is to start an aimbient sound | 
+| Function Name |  ```Function Call``` | Description | 
+| Function Name |  ```Function Call``` | Description | 
+| Function Name |  ```Function Call``` | Description | 
+| Function Name |  ```Function Call``` | Description | 
