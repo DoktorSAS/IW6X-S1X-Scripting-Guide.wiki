@@ -1,5 +1,7 @@
 # Functions List
 
+The functions listed below are the functions made available by the [X Labs](https://xlabs.dev/) team for script development in Lua. All functions listed can be called directly from the Lua script without being defined within the code. Functions must be linked to an entity or process to be called. In this case the functions come called through the prefix `game:` since we can consider them like functions belonging to the game.
+
 |  Function Name |  Function Call | Description | 
 |:---|:-----------:|:---:|
-| clientprint  | ```clientprint(player, "Message" )``` | The server function to make an iPrintLn to the player defined in the function call |
+| clientprint  | ```game:clientprint(player, "Message" )``` | The server function to make an iPrintLn to the player defined in the function call |
