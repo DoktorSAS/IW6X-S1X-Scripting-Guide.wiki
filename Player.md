@@ -15,4 +15,12 @@ The infomations of an entity are contained in the object itself. In fact through
 | Data Name  | Data Call  | Description  |
 |:---|:-----------:|:---:|
 | name  | `player.name`  | This data value contains the name of the player | 
+| name  | `player.name`  | This data value contains the name of the player | 
+
+| name  | `player.name`  | This data value contains the name of the player | 
+
+| name  | `player.name`  | This data value contains the name of the player | 
+
+| name  | `player.name`  | This data value contains the name of the player | 
+
 
