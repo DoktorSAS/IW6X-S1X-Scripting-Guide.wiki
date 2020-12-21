@@ -22,7 +22,6 @@ tactical_insertions = {};
 for i = 0, 18, 1 do
     tactical_insertions[i] = {origin = nil, stick = nil, fx = nil, hud = nil};
 end
-
 local flarefx = game:loadfx("fx/misc/flare_ambient");
 game:precachemodel("emergency_flare_iw6");
 
@@ -30,9 +29,11 @@ function makePersonalUsable(trig, plr)
     local players = AllPlayers;
 
     for i, player in ipairs(players) do
-    		player == plr 
-    			and trig:enableplayeruse(player)
-    			or trig:disableplayeruse(player)
+        if player == plr then
+            trig:enableplayeruse(player);
+        else
+            trig:disableplayeruse(player);
+        end
     end       
 end
 
