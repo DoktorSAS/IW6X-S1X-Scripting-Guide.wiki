@@ -4,3 +4,5 @@
 	* [Level](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/Level)
   * [HUD Object](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/hudobject)
   * [Utilites](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/utilities)
+  * [Scripts](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/scripts)
+	* [Tactical Insertion](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/TacticalInsertion)
