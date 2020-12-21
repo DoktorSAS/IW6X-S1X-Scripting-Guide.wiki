@@ -1,7 +1,6 @@
 # Tactical Insertion
 The [Tactical Insertion](https://callofduty.fandom.com/wiki/Tactical_Insertion#:~:text=Tactical%20Insertion%20is%20an%20equipment,or%20by%20shooting%20at%20it.) is a very famous item in the Call of Duty community. This item is often used by players who practice Trickshottin and Sniping. This simple script will allow you to implement the Tactical Insertion on Call of Duty Ghost as well.
 ```Lua
--- utils
 AllPlayers = {};
 
 level:onnotify("connected", function (player)
@@ -38,9 +37,6 @@ function makePersonalUsable(trig, plr)
 end
 
 function onPlayerSpawned(player)
-    -- workaroud for tls stuff
-    --player:takeallweapons();
-    --player:clearperks();
     player:freezecontrols(0);
     player:setperk("specialty_tacticalinsertion", false, true);
     player:setactionslot(3, "", "flare_mp")
