@@ -17,14 +17,14 @@ local colors = {    red = "^1",
 		    rainbow = "^0"
 		}
 ```
-
+### Teams
 ```Lua
 local teams = { spectator = "spectator",
 		axis = "axis",
 		allies = "allies"
 	      }
 ```
-
+### Sessionstate
 ```Lua
 local sessionstate = {	spectator = "spectator",
 			dead = "dead",
