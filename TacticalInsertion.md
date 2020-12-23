@@ -101,6 +101,8 @@ function onPlayerSpawned(player)
             if(attacker.team == player.team) then
                 return;
             end
+            attacker:setclientomnvar( "damage_feedback", "standard" );
+            attacker:playlocalsound( "MP_hit_alert" );
             tactical_insertions[playerId].stick:delete();
             tactical_insertions[playerId].fx:delete();
             tactical_insertions[playerId] = {origin = nil, stick = nil, fx = nil};
