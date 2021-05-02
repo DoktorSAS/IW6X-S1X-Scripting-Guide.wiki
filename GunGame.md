@@ -280,7 +280,7 @@ function team_win( team )
     local players = game:getentarray("player", "classname")
     for i = 1, #players do 
         if players[i].team == team then
-            show_message(players[i], "Your team ^2Win ^7the Game")
+            show_message(players[i], "Your team ^2Won ^7the Game")
         else
             show_message(players[i], "Your team ^1Lost ^7the Game")
         end
