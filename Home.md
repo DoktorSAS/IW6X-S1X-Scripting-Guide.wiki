@@ -1,6 +1,10 @@
 # IW6X/S1X Scripting Guide
 [IW6X](https://xlabs.dev/) is a Call Of Duty Ghost client that lets you play with other users through servers managed by the community itself. This client allows you to make changes to the game and modes through the [Lua](https://www.lua.org/) programming language. [S1X](https://xlabs.dev/) is a Call Of Duty Advanced Warfare client which, like IW6X, uses the same system as Lua support with a few minor differences in some function calls.
 This guide is intended to help you understand the basic mechanisms for scripting in Lua on [IW6X and S1X](https://xlabs.dev/).
+# How to load/create script
+Creating or loading scripts is very easy. You have to open the game folder and then open the iw6x/s1x folder. There you will find a scripts folder (if there are no folders, create them).
+What is in the scripts folder will be loaded. To begin with, simply create another folder and write the code in it. The file that defines the whole script is the __init__.lua file. In fact this file will be the only one read by the game by default.
+
 #### IW6X Extra
 * [Scr_AddClassField Dump](https://pastebin.com/C0CEiz2h)
 * [Weapons](https://pastebin.com/c9ehyARv)
