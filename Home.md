@@ -15,7 +15,8 @@ This guide is intended to help you understand the basic mechanisms for scripting
 
 # How to load/create script
 Creating or loading scripts is very easy. You have to open the game folder and then open the iw6x/s1x folder. There you will find a scripts folder (if there are no folders, create them).
-What is in the scripts folder will be loaded. To begin with, simply create another folder and write the code in it. The file that defines the whole script is the __init__.lua file. In fact this file will be the only one read by the game by default.
+What is in the scripts folder will be loaded. To begin with, simply create another folder and write the code in it. The file that defines the whole script is the `__init__.lua` file. In fact this file will be the only one read by the game by default.
+To include a lua file other than `__init__.lua`, you must use the include function and specify the file name, such as `include("bots")`.
 
 # Notify / Events
 Notifications are in-game events called on certain occasions. Through lua we can determine what to do once we receive a notify. In fact we can capture these Notify and choose the operations to do.
