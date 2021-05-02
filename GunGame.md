@@ -34,7 +34,7 @@ Config.HumiliatonsForKill = 1
     dm  -> Free For All
     war -> Team Deathmatch
 ]]--
-Config.Gametype = "war"
+Config.Gametype = "dm"
 
 --[[ GunGame ]]--
 include("utilities")
