@@ -1,7 +1,7 @@
 # Gungame
 The [Gun Game](https://callofduty.fandom.com/wiki/Gun_Game) is a very famous gamemodein the Call of Duty community. On Advanced Warfare this mode is present but it is not comparable with other Call of Duty modes. This script recreates the original gungame experience. Allowing also the possibility to configure the mode in an easy and fast way.
 
-### __init__.lua
+### init
 ```Lua
 --[[
    Mod: Custom GunGame
