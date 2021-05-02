@@ -7,4 +7,4 @@
 * [IW6X Scripts](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/scripts)
   * [Tactical Insertion](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/TacticalInsertion)
 * [S1X Scripts](https://github.com/DoktorSAS/S1X-Scripting-Guide/wiki/scripts)
-    * [Tactical Insertion](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/TacticalInsertion)
+    * [GunGame](https://github.com/DoktorSAS/IW6X-Scripting-Guide/wiki/GunGame)
