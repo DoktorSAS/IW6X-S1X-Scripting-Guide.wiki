@@ -117,13 +117,19 @@ end
 function onPlayerConnected( player )
     local timer = game:oninterval(client_print, 1000)
     player:onnotifyonce("disconnect", function ()
-        local timer:clear();
+        timer:clear();
     end)
 end
 
 level:onnotify("connected", onPlayerConnected)
 ```
-
+# Entity Function
+In gsc the entity affected by a call to a function is renamed self. In lua this is not quite possible but you can build functions that belong to the entity. In fact, I can call a function without having to pass the player entity as an input parameter, but I can use self directly. 
+```Lua
+function entity:client_print()
+    game:clientprint(self, "Respect the rules");  
+end
+```
 # Socials
 
 <a href="https://twitter.com/DoktorSAS"> <img src="https://i.imgur.com/rcPkXtU.png" width="50" high = "50"/> <a href="https://www.twitch.tv/doktorsas"> <img src="https://i.imgur.com/xAANm7S.png" width="50" high = "50"/> </a><a href="https://twitter.com/DoktorSAS"> <img src="https://i.imgur.com/XlctxvH.png" width="50" high = "50"/> </a><img src="https://i.imgur.com/xzVHhFY.png" width="50" high = "50"/> </a><a href="https://www.youtube.com/channel/UCfMGaICm89h7g-54iBTFA4w">
