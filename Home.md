@@ -1,9 +1,15 @@
-# IW6X Scripting Guide
-[IW6X](https://xlabs.dev/) is a Call Of Duty Ghost client that lets you play with other users through servers managed by the community itself. This client allows you to make changes to the game and modes through the [Lua](https://www.lua.org/) programming language. 
-This guide is intended to help you understand the basic mechanisms for scripting in Lua on [IW6X](https://xlabs.dev/).
+# IW6X/S1X Scripting Guide
+[IW6X](https://xlabs.dev/) is a Call Of Duty Ghost client that lets you play with other users through servers managed by the community itself. This client allows you to make changes to the game and modes through the [Lua](https://www.lua.org/) programming language. [S1X](https://xlabs.dev/) is a Call Of Duty Advanced Warfare client which, like IW6X, uses the same system as Lua support with a few minor differences in some function calls.
+This guide is intended to help you understand the basic mechanisms for scripting in Lua on [IW6X and S1X](https://xlabs.dev/).
+#### IW6X Extra
 * [Scr_AddClassField Dump](https://pastebin.com/C0CEiz2h)
 * [Weapons](https://pastebin.com/c9ehyARv)
 * [Function Table](https://github.com/XLabsProject/iw6x-client/blob/develop/src/client/game/scripting/function_tables.cpp)
+
+#### S1X Extra
+* [Multiplayers Weapons](https://pastebin.com/WkWCZExe)
+* [Function Table](https://github.com/XLabsProject/s1x-client/blob/develop/src/client/game/scripting/function_tables.cpp)
+
 # Notify / Events
 Notifications are in-game events called on certain occasions. Through lua we can determine what to do once we receive a notify. In fact we can capture these Notify and choose the operations to do.
 IW6X provides two functions for notifications, one is used to call it every time the event is captured ( `level:onnotify("event", function)` ) and another is used once, the first time the event occurs ( `level:onnotifyonce("event",function)` ).
