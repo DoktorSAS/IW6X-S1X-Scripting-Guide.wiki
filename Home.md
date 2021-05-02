@@ -5,10 +5,12 @@ This guide is intended to help you understand the basic mechanisms for scripting
 * [Scr_AddClassField Dump](https://pastebin.com/C0CEiz2h)
 * [Weapons](https://pastebin.com/c9ehyARv)
 * [Function Table](https://github.com/XLabsProject/iw6x-client/blob/develop/src/client/game/scripting/function_tables.cpp)
+* [IW6 Dump](https://github.com/Joelrau/iw6_dump)
 
 #### S1X Extra
 * [Multiplayers Weapons](https://pastebin.com/WkWCZExe)
 * [Function Table](https://github.com/XLabsProject/s1x-client/blob/develop/src/client/game/scripting/function_tables.cpp)
+* [S1 Dump](https://github.com/Joelrau/s1_dump)
 
 # Notify / Events
 Notifications are in-game events called on certain occasions. Through lua we can determine what to do once we receive a notify. In fact we can capture these Notify and choose the operations to do.
