@@ -1,5 +1,7 @@
-# Gungame
+# S1X GunGame
 The [Gun Game](https://callofduty.fandom.com/wiki/Gun_Game) is a very famous gamemodein the Call of Duty community. On Advanced Warfare this mode is present but it is not comparable with other Call of Duty modes. This script recreates the original gungame experience. Allowing also the possibility to configure the mode in an easy and fast way.
+
+Download: [Here](https://github.com/DoktorSAS/IW6X-S1X-Scripting-Guide/blob/main/S1/S1X_GunGame.rar?raw=true)
 
 ### init
 ```Lua
