@@ -31,3 +31,39 @@ local sessionstate = {	spectator = "spectator",
 			playing = "playing"
                      }
 ```
+
+# String Utilities
+Since a lot of work is done with lua, there are some functions that can simplify a scripter's work. These functions can also be found online. But to simplify your search I'll put some of them here.
+### Split
+```Lua
+function split(pString, pPattern)
+    Table = {}  -- NOTE: use {n = 0} in Lua-5.0
+    fpat = "(.-)" .. pPattern
+    last_end = 1
+    s, e, cap = pString:find(fpat, 1)
+    while s do
+       if s ~= 1 or cap ~= "" then
+      table.insert(Table,cap)
+       end
+       last_end = e+1
+       s, e, cap = pString:find(fpat, last_end)
+    end
+    if last_end <= #pString then
+       cap = pString:sub(last_end)
+       table.insert(Table, cap)
+    end
+    return Table
+ end
+```
+### String/Double to int 
+```Lua
+function toint(n)
+    local s = tostring(n)
+    local i, j = s:find('%.')
+    if i then
+        return tonumber(s:sub(1, i-1))
+    else
+        return n
+    end
+end
+```
