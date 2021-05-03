@@ -3,6 +3,18 @@ The [Gun Game](https://callofduty.fandom.com/wiki/Gun_Game) is a very famous gam
 
 Download: [Here](https://github.com/DoktorSAS/IW6X-S1X-Scripting-Guide/blob/main/S1/S1X_GunGame.rar?raw=true)
 
+### Add guns to the weapon rotation
+Adding weapons is very simple, simply add the name of the weapon you wish to add to the list, nothing else is needed.
+```Lua
+local guns = {
+                "weapon1", 
+                "weapon2",
+                ...,
+                "weaponX"
+}
+```
+# Files Needed
+This are all the files who you need to implement in your script folder to make it work as intended
 ### init
 ```Lua
 --[[
